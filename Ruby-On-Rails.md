@@ -39,5 +39,23 @@ Base de datos: db_usuario
   #port: 5432
 
 
+añadir atributos a una tabla en migrate rails
+
+add_column :autors, :name, :string
+add_column :autors, :last_name, :string
+
+Rails console 
+
+a = Autor.new
+a.nombre = 'Pedro'
+a.apellidos = 'Perez'
+a.save 
+
+
+
+
+
+
+
 
 
