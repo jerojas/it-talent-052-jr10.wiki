@@ -26,5 +26,11 @@ rails db:seed
 
 Para instalar una gema se debe eliminar gemfile.lock 
 
+ir a aplication.js 
+
+colocar 
+
+requiere jquery3 
+
 
 
