@@ -27,4 +27,14 @@ Las vistas deben estar bajo api/v1/locations/vista
 show.json.builder
 
 
+Admite peticiones de cualquier origen 
+rack-cors
+https://github.com/cyu/rack-cors
+
+Despues de meter una gema nueva se debe hacer bundle install 
+
+
+
+
+
 
